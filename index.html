@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Real Executor | Free Windows Roblox Scripting Tool with Built-In ScriptHub</title>
+
+<meta name="description" content="Real Executor is a free Windows Roblox script executor with key system, featuring 100% sUNC, built-in ScriptHub, and custom themes. Windows 10/11 ready.">
+
+<meta name="keywords" content="Real Executor, Free Roblox Executor, Key System Executor, Real Scripting Tool, sUNC 100, Real Windows Download">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Real Executor">
+<meta name="theme-color" content="#0f0a1e">
+
+<link rel="canonical" href="https://real-r-executor
+.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Real Executor Download for Windows">
+<meta property="og:description" content="Download Real Executor for Windows. 100% sUNC, ScriptHub, custom themes, and regular updates.">
+<meta property="og:url" content="https://real-r-executor
+.github.io/">
+<meta property="og:image" content="https://real-r-executor
+.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Real Executor Download">
+<meta name="twitter:description" content="Free Roblox script executor for Windows with 100% sUNC and ScriptHub.">
+<meta name="twitter:image" content="https://real-r-executor
+.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Real Executor",
+  "applicationCategory":"DeveloperApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"Real Executor is a free Roblox script executor for Windows featuring 100% sUNC and ScriptHub.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://real-r-executor
+.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#0f0a1e;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#8b5cf635,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#a78bfa35,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(15,10,30,.8);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#a78bfa,#8b5cf6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#ede9fe;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#7c3aed,#8b5cf6);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(124,58,237,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#a78bfa,#8b5cf6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#7c3aed,#8b5cf6);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(124,58,237,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#8b5cf6;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#a78bfa;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:#ffffff12;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;
+  color:#94a3b8;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#7c3aed,#8b5cf6);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(124,58,237,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Real Executor
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://a777.lt/DXvPex" class="download-btn">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">Real Executor</span><br>
+For Windows
+</h1>
+
+<p>
+Real Executor is a free Windows-based Roblox script executor featuring 100% sUNC compatibility, a built-in ScriptHub, and a modern script editor with custom themes. Built by the Project Real team, Real receives frequent updates (version 1.8.x) to maintain compatibility. A key system is required for access.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://a777.lt/DXvPex" class="btn primary">
+Download Real Executor
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>100% sUNC</h3>
+<p>Full Function Compatibility</p>
+</div>
+
+<div class="stat-card">
+<h3>Free</h3>
+<p>Key System Required</p>
+</div>
+
+<div class="stat-card">
+<h3>ScriptHub</h3>
+<p>Built-In Script Library</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Windows 10 & 11 Support</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+Real Executor Features
+</h2>
+
+<p class="section-sub">
+Real combines high-performance script execution with a polished editor and integrated ScriptHub for serious Roblox script users.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>100% sUNC Compatibility</h3>
+
+<p>
+Real scores 100% on the sUNC test suite (86/86 functions), ensuring maximum compatibility with community scripts and hubs.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built-In ScriptHub</h3>
+
+<p>
+Discover, save, and run scripts directly inside Real. Browse trending scripts and launch them with one click without leaving the app.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Modern Script Editor</h3>
+
+<p>
+Real includes a clean editor with tabs, syntax highlighting, autocomplete, and quick actions like Execute, Clear, Open, and Save.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Custom Themes</h3>
+
+<p>
+Choose from built-in themes like Dark, Purple, Orange, Light, Mint, Blue, Pink, and more, or create your own custom theme.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Regular Updates</h3>
+
+<p>
+The Project Real team releases patches frequently (version 1.8.x) to maintain compatibility with Roblox changes.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Active Community</h3>
+
+<p>
+Join the official Discord for updates, scripts, support, and community discussion with thousands of members.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+What Is Real Executor?
+</h2>
+
+<p class="section-sub">
+Real Executor is a free Windows-based script execution tool for Roblox, built by the Project Real team. It combines high sUNC compatibility with a polished editor experience and integrated ScriptHub.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Roblox Script Execution</h3>
+
+<p>
+Real injects into the Roblox client to execute compatible Lua scripts, supporting a wide range of community resources.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built for Windows</h3>
+
+<p>
+The executor is tailored for Windows 10 and 11 systems, with optimizations for desktop performance.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Developer-Friendly</h3>
+
+<p>
+With a modern editor, ScriptHub, and custom themes, Real appeals to users who want a complete scripting environment.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+How To Install Real Executor
+</h2>
+
+<p class="section-sub">
+Follow these steps to set up Real Executor on Windows. Download from the official source.
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Obtain & Get Key</h3>
+
+<p>
+Visit the official Real website, complete the key system, and download the latest version.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Disable Antivirus Temporarily</h3>
+
+<p>
+Executors often trigger false positives. Add an exclusion before extracting the files.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Launch Roblox</h3>
+
+<p>
+Open Roblox and join a game, ensuring the client is fully loaded before attaching Real.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Inject & Execute</h3>
+
+<p>
+Run Real, attach to the Roblox process, and load your Lua scripts or browse ScriptHub.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why Users Choose Real Executor
+</h2>
+
+<p class="section-sub">
+Real stands out for its free access, high sUNC score, and integrated ScriptHub experience.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Free Access</h3>
+
+<p>
+Real is free to use with a key system, making it accessible to a wide audience.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>High Compatibility</h3>
+
+<p>
+With 100% sUNC, Real runs most community scripts without modification.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Complete Experience</h3>
+
+<p>
+Built-in ScriptHub, custom themes, and a modern editor make Real a complete scripting environment.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Common Real Executor Considerations
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Key System</h3>
+
+<p>
+Real requires completing a key system before use. This is standard for free executors.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Antivirus Flags</h3>
+
+<p>
+Like all executors, Real is frequently flagged by antivirus software due to game process interaction.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Detection Status</h3>
+
+<p>
+Third-party trackers list Real as "could be detected." Using any executor violates Roblox's ToS.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Is Real Executor Safe?
+</h2>
+
+<p class="section-sub">
+Safety depends on your download source. Real itself is a known executor, but third-party mirrors may contain malware.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Official Sources Only</h3>
+
+<p>
+Download Real exclusively from its official website. Avoid lookalike sites and unofficial mirrors.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Understand the Risks</h3>
+
+<p>
+Using script executors violates Roblox's ToS. Account enforcement is a real possibility.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Stay Updated</h3>
+
+<p>
+Keep your executor version current for compatibility and security fixes.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+Is Real Executor free?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes, Real is free to use with a key system. There is no paid subscription required.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does Real Executor support Windows 11?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes, Real Executor is designed for both Windows 10 and Windows 11 systems.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+What is Real's sUNC score?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Real achieves 100% on the sUNC test suite (86/86 functions), indicating high script compatibility.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Why might my antivirus flag Real?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Executors interact with game memory, which triggers heuristic detection. Add an exclusion in your antivirus settings.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Disclaimer
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+Real Executor is an independent third-party Roblox scripting tool. This website is not affiliated with Roblox Corporation or the developers of Real Executor.
+</p>
+
+<br>
+
+<p>
+Roblox is a registered trademark of Roblox Corporation. Users are solely responsible for how they use Real Executor and any scripts executed through the software.
+</p>
+
+<br>
+
+<p>
+Downloading files from unofficial sources may expose users to security risks. Always verify downloads through official channels.
+</p>
+
+<br>
+
+<p>
+The information provided on this website is for informational purposes only.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 Real Executor. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://a777.lt/DXvPex">
+Download Real
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
